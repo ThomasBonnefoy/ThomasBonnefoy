@@ -1,8 +1,8 @@
 # Thomas Bonnefoy
 
-Étudiant en **2ᵉ année de BUT Informatique** à l'IUT Lyon 1 (site de Bourg-en-Bresse), je m'intéresse particulièrement au **développement web**, à **Linux**, aux **réseaux**, à l'**administration système** et à l'**auto-hébergement**. J'aime apprendre en réalisant des projets concrets et comprendre le fonctionnement des technologies que j'utilise. Je suis actuellement en train de lancer [**LockDesk**](https://lockdesk.fr), une application Windows 11 de concentration en un clic, aujourd'hui en bêta.
+**Français** · [English](https://github.com/ThomasBonnefoy/ThomasBonnefoy/blob/main/README.en.md)
 
-*2nd-year **Computer Science** student (BUT Informatique) at IUT Lyon 1, interested in **web development**, **Linux**, **networking**, **system administration** and **self-hosting**. I enjoy learning through hands-on projects and understanding how the technologies I use actually work. I'm currently launching [**LockDesk**](https://lockdesk.fr), a one-click focus app for Windows 11, now in beta.*
+Étudiant en **2ᵉ année de BUT Informatique** à l'IUT Lyon 1 (site de Bourg-en-Bresse), je m'intéresse particulièrement au **développement web**, à **Linux**, aux **réseaux**, à l'**administration système** et à l'**auto-hébergement**. J'aime apprendre en réalisant des projets concrets et comprendre le fonctionnement des technologies que j'utilise. Je suis actuellement en train de lancer [**LockDesk**](https://lockdesk.fr), une application Windows 11 de concentration en un clic, aujourd'hui en bêta.
 
 * **Portfolio :** [thomasbonnefoy.github.io](https://thomasbonnefoy.github.io)
 * **Email :** [thomas.bonnefoy14@gmail.com](mailto:thomas.bonnefoy14@gmail.com)
@@ -22,7 +22,7 @@
 
 ### Projets universitaires (SAE — IUT Lyon 1)
 
-Les projets ci-dessous sont réalisés en équipe dans le cadre des SAEs (Situation d'Apprentisage Evaluée) du BUT Informatique.
+Les projets ci-dessous sont réalisés en équipe dans le cadre des SAEs (Situation d'Apprentissage Évaluée) du BUT Informatique.
 
 | Projet | Description | Technos |
 | --- | --- | --- |
