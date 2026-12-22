@@ -1,8 +1,8 @@
 # Thomas Bonnefoy
 
-Étudiant en **2ᵉ année de BUT Informatique** à l'IUT Lyon 1 (site de Bourg-en-Bresse), je m'intéresse particulièrement au **développement web**, à **Linux**, aux **réseaux**, à l'**administration système** et à l'**auto-hébergement**. J'aime apprendre en réalisant des projets concrets et comprendre le fonctionnement des technologies que j'utilise.
+Étudiant en **2ᵉ année de BUT Informatique** à l'IUT Lyon 1 (site de Bourg-en-Bresse), je m'intéresse particulièrement au **développement web**, à **Linux**, aux **réseaux**, à l'**administration système** et à l'**auto-hébergement**. J'aime apprendre en réalisant des projets concrets et comprendre le fonctionnement des technologies que j'utilise. Je suis actuellement en train de lancer [**LockDesk**](https://lockdesk.fr), une application Windows 11 de concentration en un clic, aujourd'hui en bêta.
 
-*2nd-year **Computer Science** student (BUT Informatique) at IUT Lyon 1, interested in **web development**, **Linux**, **networking**, **system administration** and **self-hosting**. I enjoy learning through hands-on projects and understanding how the technologies I use actually work.*
+*2nd-year **Computer Science** student (BUT Informatique) at IUT Lyon 1, interested in **web development**, **Linux**, **networking**, **system administration** and **self-hosting**. I enjoy learning through hands-on projects and understanding how the technologies I use actually work. I'm currently launching [**LockDesk**](https://lockdesk.fr), a one-click focus app for Windows 11, now in beta.*
 
 * **Portfolio :** [thomasbonnefoy.github.io](https://thomasbonnefoy.github.io)
 * **Email :** [thomas.bonnefoy14@gmail.com](mailto:thomas.bonnefoy14@gmail.com)
@@ -12,10 +12,10 @@
 
 | Domaine | Technologies |
 | --- | --- |
-| **Langages** | `C++` `Kotlin` `JavaScript` `Node.js` `Python` `Bash` `Processing` `Java` `SQL` |
+| **Langages** | `C++` `C#` `Swift` `Kotlin` `JavaScript` `Node.js` `Python` `Bash` `Processing` `Java` `SQL` |
 | **Web** | `HTML` `CSS` `JavaScript` `Php` |
-| **Graphique & embarqué** | `Qt 6` `Arduino` `ESP32` `ESP-NOW` `Raspberry Pi` |
-| **Systèmes & infra** | `Linux` `Docker` `systemd` `Caddy` `Tailscale` `ntfy` `Samba` `rsync` `Windows` `VMware` |
+| **Graphique & embarqué** | `Qt 6` `WPF` `SwiftUI` `Arduino` `ESP32` `ESP-NOW` `Raspberry Pi` |
+| **Systèmes & infra** | `.NET` `Linux` `Docker` `systemd` `Caddy` `Tailscale` `ntfy` `Samba` `rsync` `Windows` `VMware` |
 | **Réseaux** | `TCP/IP` `IPv4` `DHCP` `RIP` `NAT` `VLAN` `Packet Tracer` `Wireshark` `SSH` |
 | **Outils & IDE** | `Git` `GitHub` `CMake` `VS Code` `IntelliJ IDEA` `CLion` `Qt Creator` `DataGrip` |
 | **Conception & Organisation** | `Figma` `Trello` `Canva` |
@@ -37,6 +37,7 @@ Les projets ci-dessous sont réalisés en équipe dans le cadre des SAEs (Situat
 
 | Projet | Description | Technos |
 | --- | --- | --- |
+| [LockDesk](https://lockdesk.fr) *(bêta)* | Application Windows 11 de concentration en un clic : elle change le fond d'écran, met de côté les applications et les sites distrayants, place les fenêtres, puis remet le PC exactement comme avant. Modes multiples, Pomodoro, planning et statistiques. *Code source privé.* | C#, .NET 10, WPF |
 | [XmRip](https://github.com/ThomasBonnefoy/XmRip) | Application Android open-source qui remplace Sony Sound Connect pour contrôler le casque WH-1000XM6, en implémentant le protocole propriétaire MDR v2 par socket RFCOMM Bluetooth — sans aucune dépendance externe. | C++, Kotlin, CMake, Android |
 | [BetterFinder](https://github.com/ThomasBonnefoy/BetterFinder) | Explorateur de fichiers pour macOS qui reprend les habitudes de l'Explorateur Windows avec l'apparence de macOS, et garde les lecteurs réseau toujours visibles dans la barre latérale, même quand le VPN est coupé. | Swift, SwiftUI, AppKit, macOS |
 | [Dragon Ball Super : Site de référence](https://github.com/ThomasBonnefoy/chapitre_dragon_ball_super) | Site statique de référencement des publications Dragon Ball Super, né d'un exercice de HTML au lycée et réutilisé depuis comme terrain d'apprentissage autodidacte. | HTML, CSS, JavaScript |
